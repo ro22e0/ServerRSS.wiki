@@ -90,7 +90,7 @@ En cas d'échec, la réponse sera :
 
 ## Déconnexion d'un utilisateur
 
-Afin de déconnecter un utilisateur, il faut effectuer une requête `DELETE` sur le chemin `/users/{userId}`
+Afin de déconnecter un utilisateur, il faut effectuer une requête `DELETE` sur le chemin `/users/sign_out`
 
 En cas de succès, la réponse au format JSON sera :
 ```json
