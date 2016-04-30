@@ -62,7 +62,7 @@ En cas d'erreur, la réponse sera :
 
 ## Mise-à-jour d'un utilisateur
 
-Afin de mettre à jour un utilisateur, il faut effectuer une requête `PUT` sur le chemin `/users/:id` avec JSON :
+Afin de mettre à jour un utilisateur, il faut effectuer une requête `PUT` sur le chemin `/users` avec JSON :
 ```json
 {
   "firstname": "foo",
@@ -78,6 +78,24 @@ En cas de succès, la réponse au format JSON sera :
   "firstname": "foo",
   "lastname": "bar",
   "email": "foobar@example.com"
+}
+```
+
+En cas d'échec, la réponse sera :
+```json
+{
+  "error": "message"
+}
+```
+
+## Déconnexion d'un utilisateur
+
+Afin de déconnecter un utilisateur, il faut effectuer une requête `DELETE` sur le chemin `/users/{userId}`
+
+En cas de succès, la réponse au format JSON sera :
+```json
+{
+  "status" : "message"
 }
 ```
 
