@@ -6,4 +6,4 @@ Welcome to the Javanaise server wiki!
 
 * [Usages](https://github.com/ro22e0/ServerRSS/wiki/usage)
     * [Utilisateurs](https://github.com/ro22e0/ServerRSS/wiki/Utilisateurs)
-    * [Feeds](https://github.com/ro22e0/ServerRSS/wiki/Flux)
+    * [Flux](https://github.com/ro22e0/ServerRSS/wiki/Flux)
