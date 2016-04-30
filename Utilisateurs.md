@@ -105,3 +105,21 @@ En cas d'échec, la réponse sera :
   "error": "message"
 }
 ```
+
+## Suppression d'un utilisateur
+
+Afin de déconnecter un utilisateur, il faut effectuer une requête `DELETE` sur le chemin `/users/{userId}`
+
+En cas de succès, la réponse au format JSON sera :
+```json
+{
+  "status" : "message"
+}
+```
+
+En cas d'échec, la réponse sera :
+```json
+{
+  "error": "message"
+}
+```
