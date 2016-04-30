@@ -112,6 +112,7 @@ Afin de récupérer les articles d'un flux, il faut effectuer une requête `GET`
 En cas de succès, la réponse au format JSON sera :
 ```json
 {
+  [
   {
     "title": "Viol présumé: la plainte contre Édouard Louis est jugée irrecevable",
     "link": "http://rss.lefigaro.fr/~r/lefigaro/laune/~3/UnCJT3Etq-o/story01.htm",
