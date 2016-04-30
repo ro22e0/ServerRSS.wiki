@@ -56,7 +56,7 @@ En cas de succès, la réponse au format JSON sera :
 En cas d'erreur, la réponse sera :
 ```json
 {
-  "error": "Invalid login credentials. Please try again."
+  "error": "message"
 }
 ```
 
