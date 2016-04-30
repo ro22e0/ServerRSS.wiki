@@ -1,7 +1,5 @@
 #Table des usages
   
-##1.  [Users](https://github.com/T3tr0/kairos-api/wiki/Usage-:-Utilisateurs)
+##1.  [Utilisateurs](https://github.com/ro22e0/ServerRSS/wiki/Usage/Utilisateurs)
 
-##3.  [Feeds](https://github.com/T3tr0/kairos-api/wiki/Usage-:-Flux)
-
-##4.  [Items](https://github.com/T3tr0/kairos-api/wiki/Usage-:-Articles)
+##2.  [Flux](https://github.com/ro22e0/ServerRSS/wiki/Usage/Flux)
