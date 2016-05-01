@@ -47,7 +47,7 @@ La récupération des flux se fait par une requête `GET` sur le chemin `/feeds`
 En cas de succès, le client reçoit un JSON avec le flux créé :
 ```json
 {
-  [
+  feeds : [
   {
   "id": 1,
   "title": "jeuxvideo.com",
@@ -160,7 +160,7 @@ Afin de récupérer les articles d'un flux, il faut effectuer une requête `GET`
 En cas de succès, la réponse au format JSON sera :
 ```json
 {
-  [
+  items : [
   {
     "title": "Viol présumé: la plainte contre Édouard Louis est jugée irrecevable",
     "link": "http://rss.lefigaro.fr/~r/lefigaro/laune/~3/UnCJT3Etq-o/story01.htm",
