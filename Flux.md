@@ -40,6 +40,54 @@ En cas d'erreur, un JSON avec les erreurs est envoyé :
 }
 ```
 
+##Récupération des flux
+
+La récupération des flux se fait par une requête `GET` sur le chemin `/feeds`.
+
+En cas de succès, le client reçoit un JSON avec le flux créé :
+```json
+{
+  [
+  {
+  "id": 1,
+  "title": "Le Figaro : A la Une",
+  "description": "A la Une : Retrouvez toute l'actualité en France, à l'international, l'actualité économique et politique avec Le Figaro",
+  "author": null,
+  "link": "http://www.lefigaro.fr",
+  "uri": null,
+  "imageUrl": "http://www.lefigaro.fr/rss/img/logo_figaro.gif",
+  "language": "fr",
+  "copyright": "Droits de reproduction et de diffusion réservés lefigaro.fr",
+  "pubDate": 1460736781000,
+  "lastBuildDate": null,
+  "docs": null,
+  "managingEditor": null,
+  "webMaster": null,
+  "category": null,
+  "generator": null
+  },
+  {
+  "id": 2,
+  "title": "Le Figaro : A la Une",
+  "description": "A la Une : Retrouvez toute l'actualité en France, à l'international, l'actualité économique et politique avec Le Figaro",
+  "author": null,
+  "link": "http://www.lefigaro.fr",
+  "uri": null,
+  "imageUrl": "http://www.lefigaro.fr/rss/img/logo_figaro.gif",
+  "language": "fr",
+  "copyright": "Droits de reproduction et de diffusion réservés lefigaro.fr",
+  "pubDate": 1460736781000,
+  "lastBuildDate": null,
+  "docs": null,
+  "managingEditor": null,
+  "webMaster": null,
+  "category": null,
+  "generator": null
+  }
+  ]
+}
+```
+
 ## Abonnement à un flux
 
 L'abonnement à un flux se fait par une requête `POST` sur le chemin `/feeds/subscribe`.
